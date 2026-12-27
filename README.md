@@ -1,4 +1,4 @@
-# Timestomping Detection in NTFS
+# NTFS CHRONO
 
 An end-to-end digital forensics project for detecting timestamp tampering (timestomping) on NTFS volumes by correlating metadata from $MFT, $UsnJrnl, and $LogFile.
 
