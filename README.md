@@ -175,4 +175,4 @@ Backend API: http://127.0.0.1:5000
 
 - Forensic extraction requires elevated privileges on Windows.
 - Use controlled test data before analyzing production systems.
-- Review TROUBLESHOOTING.md and API_CHECK.md for diagnostic guidance.
+- Review TROUBLESHOOTING.md and API_CHECK.md for diagnostic guidance. 
